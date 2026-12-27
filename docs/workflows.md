@@ -73,7 +73,7 @@ meta messenger reply PERSON_ID --account work --message "Thanks for writing!" --
 `--dry-run` to send. One account stores one Page token, so configure one account per Page.
 
 The app needs `pages_messaging`, `pages_manage_metadata`, and `pages_read_engagement`, and the
-person who created the token must have the Page's messaging task. Meta requires Advanced Access
-for conversations with people who have no role on the Page. Replies are normally accepted only
+person who created the token must have the Page's messaging task. Meta can require App Review
+before the app may message people who have no role on it. Replies are normally accepted only
 within 24 hours of the person's latest message, and details are available only for the 20 most
 recent messages in a conversation.
