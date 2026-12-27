@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/jjuanrivvera/meta-cli)
 
-**Publish and manage Instagram, Facebook Pages, and WhatsApp Business from one command line.**
+**Publish and manage Instagram, Facebook Pages, Messenger, and WhatsApp Business from one command line.**
 
 [Documentation](https://jjuanrivvera.github.io/meta-cli/) · [Command reference](https://jjuanrivvera.github.io/meta-cli/commands/meta/)
 
@@ -69,8 +69,8 @@ meta doctor --account work
 Credentials go to the operating-system keyring. On a headless system, an encrypted file backend
 can be selected explicitly with `META_KEYRING_BACKEND=file` and a password supplied through
 `META_KEYRING_PASSWORD`; plaintext credentials are never written to configuration.
-The `auth pages --save` step derives and stores the Page access token that every `pages` command
-uses. Set `META_APP_SECRET` for one invocation or use `auth login --prompt-app-secret` when
+The `auth pages --save` step derives and stores the Page access token that every `pages`
+and `messenger` command uses. Set `META_APP_SECRET` for one invocation or use `auth login --prompt-app-secret` when
 `appsecret_proof` is required; app secrets are never accepted as command-line values.
 
 Explore and publish:
